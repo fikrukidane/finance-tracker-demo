@@ -1,0 +1,19 @@
+# Sensitive data — never commit
+.env
+data/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+*.egg-info/
+
+# Plaid Quickstart original files (not your code)
+server.py
+requirements.txt
+__pycache__/
+*.pyc
+data/
+.env
